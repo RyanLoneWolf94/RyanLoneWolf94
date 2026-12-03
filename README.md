@@ -1,4 +1,4 @@
-<h1 align="center">Ryan Makwabarara</h1>
+<h1 align="center">Ryan Nyasha Makwabarara</h1>
 
 <p align="center">
   <strong>Software Developer · Digital Solutions &amp; Brand Strategist</strong><br>
